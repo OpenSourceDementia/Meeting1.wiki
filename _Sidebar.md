@@ -3,4 +3,5 @@
 
 ### Logistics
 [[Attendees]]
+
 [[Location]]
