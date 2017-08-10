@@ -1,0 +1,3 @@
+The initial intention of the consortium is to pursue a project broadly in the area of how inflammation is linked to dementia. Can we identify a molecule suitable for the treatment of inflammation that might serve as (a starting point) for a medicine that could help prevent or delay the onset of dementia?
+
+The aim of the meeting is to bring together 20 experts from across the field to identify the most impactful projects that could be pursued in this space.
