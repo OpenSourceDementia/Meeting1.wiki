@@ -8,11 +8,17 @@
 
 ## Suggestions
 
-Professor Simon Lovestone
-Professor Paul Brennan
-Professor Michael Kassiou
-University of Southampton
+[Professor Simon Lovestone](https://www.psych.ox.ac.uk/research/dementia-research-group), The University of Oxford
+
+[Professor Paul Brennan](http://oxford-ddi.alzheimersresearchuk.org/ddi-oxford/about-the-institute/our-team/), The University of Oxford
+
+[Professor Michael Kassiou](http://sydney.edu.au/science/people/michael.kassiou.php), The University of Sydney
+
+[Dr Diego Gomez-Nicola](https://www.southampton.ac.uk/news/2016/04/tackling-inflammation-in-alzheimers.page), The University of Southampton
+
 Alz UK
-Alz NY
-Professor Gipi Schiavo
+
+[Howard Fillit](https://www.alzdiscovery.org/about-addf/staff), Founding Executive Director and Chief Science Officer, Alzheimer's Drug Discovery Foundation.
+
+[Paul Fish](http://ucl-ddi.alzheimersresearchuk.org/ddi-london/about-the-institute/our-team/), the UCL Alzheimer's Drug Discovery Initiative
 
