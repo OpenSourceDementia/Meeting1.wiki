@@ -16,7 +16,7 @@
 
 [Dr Diego Gomez-Nicola](https://www.southampton.ac.uk/news/2016/04/tackling-inflammation-in-alzheimers.page), The University of Southampton
 
-Alz UK
+[Professor Marc Feldmann](https://en.wikipedia.org/wiki/Marc_Feldmann), The University of Oxford
 
 [Howard Fillit](https://www.alzdiscovery.org/about-addf/staff), Founding Executive Director and Chief Science Officer, Alzheimer's Drug Discovery Foundation.
 
