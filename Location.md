@@ -2,7 +2,7 @@
 
 [Stanwell Tops](http://www.thetops.com.au/). Australia. [Community suggestion](https://twitter.com/monsoon0/status/896922953731907584). 
 
-[The Moeller Centre](https://www.chu.cam.ac.uk/conferences/moller-centre/), Churchill College, Cambridge. [Community suggestion]
+[The Moeller Centre](https://www.chu.cam.ac.uk/conferences/moller-centre/), Churchill College, Cambridge. Community suggestion.
 
 ### Less likely possibilities
 
