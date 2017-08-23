@@ -6,5 +6,5 @@
 
 ### Less likely possibilities
 
-[Rockefeller Bellagio](https://www.rockefellerfoundation.org/our-work/bellagio-center/). Italy. Requires application that is assessed for alignment with foundation's aims. Timescale is many months.
+[Rockefeller Bellagio](https://www.rockefellerfoundation.org/our-work/bellagio-center/). Italy. [Previously used by Open Source Pharma](http://www.opensourcepharma.net/conferences.html#Bellagio). Requires application that is assessed for alignment with foundation's aims. Timescale is many months.
 
