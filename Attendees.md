@@ -22,3 +22,14 @@
 
 [Paul Fish](http://ucl-ddi.alzheimersresearchuk.org/ddi-london/about-the-institute/our-team/), the UCL Alzheimer's Drug Discovery Initiative
 
+[George Perry](https://www.utsa.edu/biology/faculty/GeorgePerry.html), Uni Texas San Antonio, Editor-in-Chief [_J. Alz. Dis._](http://www.j-alz.com/board)
+
+Ted Yednock, CSO [Annexon Biosciences](http://www.annexonbio.com/) - company interested in C1q
+
+Arnon Rosenthal, CEO [Alector](http://alector.com/) - company also interested in C1q
+
+Mohamed Naguib Attala, [NeuroTherapia](http://www.neurotherapia.com/) - company interested in cannabinoid receptors. Drug is NTRX-07.
+
+[Alison Goate](http://labs.neuroscience.mssm.edu/project/goate-lab/), Mount Sinai. Genetic approaches. Want to upregulate TREM2, and block “PU.1”
+
+Potential coverage: Reporter: Damian Garde, @damiangarde
